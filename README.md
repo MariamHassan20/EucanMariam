@@ -1,4 +1,4 @@
-Weakly-supervised Mammogram TN Classification
+## Weakly-supervised Mammogram TN Classification
 
 This repository contains a clean implementation of Exp12 from our GLAM-based pipeline for classifying Triple Negative (TN) breast cancer from mammograms using weakly-supervised deep learning.
 
