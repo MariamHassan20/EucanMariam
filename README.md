@@ -1,4 +1,4 @@
-# EucanMariam: Weakly-supervised Mammogram TN Classification
+Weakly-supervised Mammogram TN Classification
 
 This repository contains a clean implementation of Exp12 from our GLAM-based pipeline for classifying Triple Negative (TN) breast cancer from mammograms using weakly-supervised deep learning.
 
@@ -29,4 +29,3 @@ This repository contains a clean implementation of Exp12 from our GLAM-based pip
 - `requirements.txt` — Python dependencies
 
 ## Citation
-If you use this code, please cite our paper.
